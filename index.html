@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hijrumi · Pengingat kebaikan dalam video singkat</title>
+<meta name="description" content="Video singkat berbahasa Indonesia tentang ibadah dan kebiasaan baik.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<header><nav class="wrap"><a class="brand" href="index.html"><img src="assets/logo.png" alt="Hijrumi"></a><a href="index.html#video">Video</a><a href="index.html#ikuti">Ikuti</a><a href="index.html#tentang">Tentang</a></nav></header>
+<main>
+<div class="hero"><div class="wrap">
+<h1>Jeda sebentar, ingat kebaikan.</h1>
+<p>Hijrumi membuat video singkat tentang ibadah dan kebiasaan baik, dengan bahasa yang ringan untuk menemani hari.</p>
+<a class="btn" href="https://www.youtube.com/channel/UCO-dcYNQgtnYDgcRjX9W4OQ">Tonton di YouTube</a><a class="btn ghost" href="https://t.me/hijrumi">Gabung channel Telegram</a>
+</div></div>
+<section id="video"><div class="wrap"><h2>Video terbaru</h2>
+<ul class="videos" id="daftar"></ul>
+<noscript><p><a href="https://www.youtube.com/channel/UCO-dcYNQgtnYDgcRjX9W4OQ">Lihat semua video di channel YouTube Hijrumi.</a></p></noscript>
+</div></section>
+<section id="ikuti" class="follow"><div class="wrap"><h2>Ikuti Hijrumi untuk menjadi lebih baik</h2>
+<p>Satu pengingat kecil setiap kali kamu membuka media sosial. Pilih yang paling sering kamu pakai.</p>
+<ul class="social"><li><a class="telegram" href="https://t.me/hijrumi" target="_blank" rel="noopener"><b>Telegram</b><small>Channel pengingat harian</small><span>Ikuti ↗</span></a></li><li><a class="youtube" href="https://www.youtube.com/channel/UCO-dcYNQgtnYDgcRjX9W4OQ" target="_blank" rel="noopener"><b>YouTube</b><small>Video singkat</small><span>Ikuti ↗</span></a></li><li><a class="instagram" href="https://www.instagram.com/hijrumi/" target="_blank" rel="noopener"><b>Instagram</b><small>Reels</small><span>Ikuti ↗</span></a></li><li><a class="tiktok" href="https://www.tiktok.com/@hijrumi18" target="_blank" rel="noopener"><b>TikTok</b><small>Video pendek</small><span>Ikuti ↗</span></a></li><li><a class="facebook" href="https://www.facebook.com/profile.php?id=61597596555778" target="_blank" rel="noopener"><b>Facebook</b><small>Reels & kabar</small><span>Ikuti ↗</span></a></li></ul></div></section>
+<section id="tentang"><div class="wrap legal"><h2>Tentang Hijrumi</h2>
+<p>Setiap video dibuat pendek, maksimal sekitar satu menit, dengan ilustrasi bergerak dan narasi berbahasa Indonesia. Rujukan diperiksa sebelum naskah ditulis. Sebagian ilustrasi dan suara dibuat dengan bantuan AI.</p>
+<p>Menemukan kekeliruan? Sampaikan lewat komentar video atau <a href="https://t.me/hijrumi">channel Telegram</a>.</p></div></section>
+<script src="videos.js"></script>
+<script>
+const list=document.getElementById('daftar');
+for(const v of (window.VIDEOS||[]).slice(0,5)){
+  const item=document.createElement('li'),link=document.createElement('a'),img=document.createElement('img'),title=document.createElement('b'),date=document.createElement('small');
+  link.href=v.url;link.target='_blank';link.rel='noopener';
+  img.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt='';img.loading='lazy';
+  title.textContent=v.title;
+  date.textContent=new Date(v.date+'T00:00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+  link.append(img,title,date);item.append(link);list.append(item);
+}
+if(!list.children.length)list.innerHTML='<li><a href="https://www.youtube.com/channel/UCO-dcYNQgtnYDgcRjX9W4OQ">Lihat video di YouTube</a></li>';
+</script>
+</main>
+<footer><div class="wrap"><a href="privacy.html">Kebijakan Privasi</a><a href="terms.html">Ketentuan Layanan</a><p class="ikon">Follow: <a href="https://t.me/hijrumi" target="_blank" rel="noopener">Telegram</a><a href="https://www.youtube.com/channel/UCO-dcYNQgtnYDgcRjX9W4OQ" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/hijrumi/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@hijrumi18" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597596555778" target="_blank" rel="noopener">Facebook</a></p><p>© Hijrumi</p></div></footer>
+</html>
